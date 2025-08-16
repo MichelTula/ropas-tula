@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venta de Ropas Tula</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f7f7f7;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background: #f06292;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .contenedor {
+      width: 90%;
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px 0;
+    }
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .producto {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    .producto img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    .boton {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-top: 10px;
+      background: #f06292;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+    .boton:hover {
+      background: #d81b60;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Venta de Ropas Tula</h1>
+    <p>Moda al por menor y mayor - Descuentos por más de 3 unidades 👗👕👖</p>
+  </header>
+
+  <nav>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#ofertas">Ofertas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section class="contenedor" id="catalogo">
+    <h2>Catálogo</h2>
+    <div class="catalogo">
+      <div class="producto">
+        <img src="https://via.placeholder.com/250x300.png?text=Vestido" alt="Vestido">
+        <h3>Vestido Floral</h3>
+        <p>$20.00</p>
+        <a href="https://wa.me/5355555555?text=Hola%20quiero%20comprar%20el%20Vestido%20Floral" class="boton">Comprar</a>
+      </div>
+      <div class="producto">
+        <img src="https://via.placeholder.com/250x300.png?text=Camisa" alt="Camisa">
+        <h3>Camisa Casual</h3>
+        <p>$15.00</p>
+        <a href="https://wa.me/5355555555?text=Hola%20quiero%20comprar%20la%20Camisa%20Casual" class="boton">Comprar</a>
+      </div>
+      <div class="producto">
+        <img src="https://via.placeholder.com/250x300.png?text=Pantalón" alt="Pantalón">
+        <h3>Pantalón Jeans</h3>
+        <p>$25.00</p>
+        <a href="https://wa.me/5355555555?text=Hola%20quiero%20comprar%20el%20Pantalón%20Jeans" class="boton">Comprar</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contenedor" id="ofertas">
+    <h2>Ofertas</h2>
+    <p>👉 Compras mayores de 3 unidades tienen <b>descuento especial</b>.</p>
+    <p>👉 Mensajería gratuita en La Habana para pedidos grandes.</p>
+  </section>
+
+  <section class="contenedor" id="contacto">
+    <h2>Contacto</h2>
+    <p>📍 La Habana, Cuba</p>
+    <p>📱 WhatsApp: <a href="https://wa.me/5355555555">+53 555 555 55</a></p>
+    <p>📧 Email: <a href="mailto:ventas@tula.com">ventas@tula.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Venta de Ropas Tula | Catálogo actualizado mensualmente</p>
+  </footer>
+
+</body>
+</html>
